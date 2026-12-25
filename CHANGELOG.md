@@ -2,6 +2,12 @@
 
 What changed in each version of Coco. Downloads are on the [releases page](https://github.com/ClipXonchain/coco-releases/releases).
 
+## 0.3.11 · 25 Dec 2026
+
+- **Events is its own tab (Mac),** next to News, with Economic, Earnings and Unlocks. It replaces the Calendar view inside News.
+- The tab bar stays in place when many tabs have new items.
+- Windows has the same version number and no other changes.
+
 ## 0.3.10 · 25 Dec 2026
 
 - **Calendar (Mac).** A new view in the News tab: US releases that move crypto (CPI, jobs report, Fed decisions), earnings of crypto companies and the largest stocks, and token unlocks, each with a countdown. Earnings dates are expected dates and can move.

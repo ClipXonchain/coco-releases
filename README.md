@@ -41,7 +41,7 @@ Crypto and market news breaks in many places at once: exchange announcements, ne
 | **Rules.** Pick how loud each type of alert is. | **Alerts.** A card with the headline, and the kitten reacting. |
 
 - **📰 News:** *Briefs* (short AI-written news with categories), *Live News* from Binance Square (tagged AI, Stocks, Geopolitics, Markets and more) *Foresight News* in English, and *Binance announcements* (listings, delistings, maintenance, airdrops). Read full articles inside Coco, or open the original in one click.
-- **📅 Calendar:** CPI, jobs and Fed dates, expected earnings of crypto companies and the largest stocks, and token unlocks, each with a countdown. Mac only for now.
+- **📅 Events:** CPI, jobs and Fed dates, expected earnings of crypto companies and the largest stocks, and token unlocks, each with a countdown. Mac only for now.
 - **𝕏 X:** three views. **Following** has the posts of the accounts you follow, with alerts. **X Feed** is a live feed of every post from the ~150 accounts Binance's Social tracker covers, with each account's picture and the post's image. **List** shows those accounts, searchable and grouped (Crypto, Security): follow one for alerts, and remove or restore any of the built-in accounts.
 - **📈 Markets:** a watchlist of up to 7 coins with live prices and sparklines, price alerts (tap the bell on a coin), alerts when a watched coin moves fast, and Top Movers (new highs and lows, rallies, pullbacks). No exchange account needed.
 - **🔑 Your Binance account (optional):** connect it with a read-only key to see your portfolio, open orders, Earn and activity. Coco refuses any key that can trade, withdraw or transfer. Mac only for now.
@@ -101,7 +101,7 @@ Coco 0.2.0 and older can't do this yet: install 0.2.1 or later by hand once, fro
 
 **Does it work on an Intel Mac?** Not yet. This build is for Apple Silicon.
 
-**Is there a Windows version?** Yes: `CoCo-Setup-<version>.exe` on the same releases page, for Windows 10 and 11 (64-bit). It has no Telegram, Calendar or Binance account connection yet.
+**Is there a Windows version?** Yes: `CoCo-Setup-<version>.exe` on the same releases page, for Windows 10 and 11 (64-bit). It has no Telegram, Events tab or Binance account connection yet.
 
 **Update Now asks for nothing but doesn't work.** Coco has to be in Applications (Mac) or running from a folder you can write to (Windows). Otherwise it opens the download page; install that one by hand.
 
