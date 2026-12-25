@@ -2,6 +2,14 @@
 
 What changed in each version of Coco. Downloads are on the [releases page](https://github.com/ClipXonchain/coco-releases/releases).
 
+## 0.3.10 · 25 Dec 2026
+
+- **Calendar (Mac).** A new view in the News tab: US releases that move crypto (CPI, jobs report, Fed decisions), earnings of crypto companies and the largest stocks, and token unlocks, each with a countdown. Earnings dates are expected dates and can move.
+- **Your Binance account (Mac, optional).** Connect it with a read-only key to see your portfolio, open orders, Earn and activity, with alerts for fills, deposits and withdrawals. Coco refuses any key that can trade, withdraw or transfer, keeps yours in the Keychain, and never sends it to Coco's server.
+- **Foresight News** is a new news source, in English. Mac and Windows.
+- **Simpler notification settings:** one level for each type of alert. Quiet hours are gone; you can still snooze for an hour. Mac and Windows.
+- **Fixed on Mac:** Open on an alert no longer shows the last article you read.
+
 ## 0.2.3 · 10 Nov 2026
 
 - **Easier to find.** Mac: Coco shows in the Dock and a click opens the island (Settings › General › Show Coco in the Dock turns it off). Windows: Coco shows in the taskbar and the Start menu, so you can pin it.

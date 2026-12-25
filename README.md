@@ -28,7 +28,7 @@ A kitten that lives in your Mac's notch (or at the top of your Windows screen) a
 Crypto and market news breaks in many places at once: exchange announcements, news feeds, X, Telegram groups. Coco gathers them into one small island at the top of your screen. Each source has its own rule for how loud it may be, and the kitten reacts to what happens: it celebrates a listing, worries about a delisting and naps when you snooze it.
 
 - **Lives in the notch**, or at the top centre on Macs without one and on Windows. It opens when you hover and tucks away when you leave.
-- **Alerts you control:** off, badge, ticker, card, or card with sound, for each source and each category, with quiet hours.
+- **Alerts you control:** off, badge, ticker, card, or card with sound, for each type of alert.
 - **Calm by default.** No account to make, no ads, no tracking.
 
 ## What it does
@@ -36,16 +36,18 @@ Crypto and market news breaks in many places at once: exchange announcements, ne
 | | |
 |---|---|
 | ![The News tab: Briefs, Live News and Binance announcements, each with a coloured category tag](images/news.png) | ![The Markets tab: a live watchlist with price-alert bells, and Top Movers](images/markets.png) |
-| **News.** Briefs, Live News from Binance Square and Binance announcements, tagged by topic. | **Markets.** A live watchlist, price alerts and Top Movers. Public prices only. |
-| ![The rules screen: quiet hours and a loudness picker for every source and category](images/rules.png) | ![A listing alert card with Read and Dismiss](images/alert-news.png) |
-| **Rules.** Pick how loud each source and category is. | **Alerts.** A card with the headline, and the kitten reacting. |
+| **News.** Briefs, Live News from Binance Square and Binance announcements, tagged by topic. | **Markets.** A live watchlist, price alerts and Top Movers. Prices are public data. |
+| ![The rules screen: a loudness picker for each news source](images/rules.png) | ![A listing alert card with Read and Dismiss](images/alert-news.png) |
+| **Rules.** Pick how loud each type of alert is. | **Alerts.** A card with the headline, and the kitten reacting. |
 
-- **📰 News:** *Briefs* (short AI-written news with categories), *Live News* from Binance Square (tagged AI, Stocks, Geopolitics, Markets and more) and *Binance announcements* (listings, delistings, maintenance, airdrops). Read full articles inside Coco, or open the original in one click.
+- **📰 News:** *Briefs* (short AI-written news with categories), *Live News* from Binance Square (tagged AI, Stocks, Geopolitics, Markets and more) *Foresight News* in English, and *Binance announcements* (listings, delistings, maintenance, airdrops). Read full articles inside Coco, or open the original in one click.
+- **📅 Calendar:** CPI, jobs and Fed dates, expected earnings of crypto companies and the largest stocks, and token unlocks, each with a countdown. Mac only for now.
 - **𝕏 X:** three views. **Following** has the posts of the accounts you follow, with alerts. **X Feed** is a live feed of every post from the ~150 accounts Binance's Social tracker covers, with each account's picture and the post's image. **List** shows those accounts, searchable and grouped (Crypto, Security): follow one for alerts, and remove or restore any of the built-in accounts.
-- **📈 Markets:** a watchlist of up to 7 coins with live prices and sparklines, price alerts (tap the bell on a coin), alerts when a watched coin moves fast, and Top Movers (new highs and lows, rallies, pullbacks). No exchange login, ever.
+- **📈 Markets:** a watchlist of up to 7 coins with live prices and sparklines, price alerts (tap the bell on a coin), alerts when a watched coin moves fast, and Top Movers (new highs and lows, rallies, pullbacks). No exchange account needed.
+- **🔑 Your Binance account (optional):** connect it with a read-only key to see your portfolio, open orders, Earn and activity. Coco refuses any key that can trade, withdraw or transfer. Mac only for now.
 - **👛 Wallet:** watch up to three EVM or Solana addresses (addresses only, never keys), with totals, top holdings and alerts when tokens arrive, leave or get swapped.
 - **💬 Telegram:** unread chats, new messages as alerts, and quick replies. Mac only for now.
-- **🔔 Alerts:** five levels per source and per category, quiet hours, a one-hour snooze and several alert sound sets.
+- **🔔 Alerts:** five levels for each type of alert, a one-hour snooze and several alert sound sets.
 - **🐱 The kitten:** 15 moods that follow what is happening, with eyes that follow your pointer. Three themes (Midnight, Aurora, Graphite) and two Home layouts.
 - **Open at login** from Settings.
 
@@ -99,7 +101,7 @@ Coco 0.2.0 and older can't do this yet: install 0.2.1 or later by hand once, fro
 
 **Does it work on an Intel Mac?** Not yet. This build is for Apple Silicon.
 
-**Is there a Windows version?** Yes: `CoCo-Setup-<version>.exe` on the same releases page, for Windows 10 and 11 (64-bit). It has no Telegram yet.
+**Is there a Windows version?** Yes: `CoCo-Setup-<version>.exe` on the same releases page, for Windows 10 and 11 (64-bit). It has no Telegram, Calendar or Binance account connection yet.
 
 **Update Now asks for nothing but doesn't work.** Coco has to be in Applications (Mac) or running from a folder you can write to (Windows). Otherwise it opens the download page; install that one by hand.
 
@@ -114,7 +116,7 @@ Coco 0.2.0 and older can't do this yet: install 0.2.1 or later by hand once, fro
 - Coco has no ads and no analytics.
 - It asks Coco's server for the news and for your plan. For that it sends an anonymous device ID (a one-way code, not your Mac's hardware ID), the app version and any X accounts you add yourself. If you activate a Premium key, it sends the key.
 - Your Telegram login stays in Coco's own private browser on your Mac. Passwords and codes you type go straight to Telegram's page, and Telegram messages are never saved to disk.
-- Coco never asks for an exchange login or keys. Markets uses public prices.
+- Prices are public, so Coco needs no exchange login. If you choose to connect your Binance account (Mac), Coco takes only a read-only key, keeps it in your Mac's Keychain and talks to Binance directly: the key and your account data never reach Coco's server.
 
 Full text: [Privacy](https://nuviolabs.xyz/privacy) · [Terms](https://nuviolabs.xyz/terms).
 
